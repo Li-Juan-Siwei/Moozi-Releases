@@ -5,6 +5,3 @@
 
 **English topics**：knowledge-base, markdown, rich-text, memos, note-taking, todo, self-hosted, local-first, personal-knowledge-base, note-taking-app, visual-notes, fleeting-notes, kanban, plugins, local-ai-assistant, rag, obsidian-alternative, heptabase-alternative```
 
-然后点 **Commit changes**。
-
-> 中文不能作为 GitHub Topics 标签保存，所以中文部分放在 Description / README 里即可。私有仓库 `Li-Juan-Siwei/Moozi` 如果也想加，同样步骤操作。
